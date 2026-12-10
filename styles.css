@@ -279,35 +279,6 @@ h1 span { color: #75e2c3; }
   border-top: 1px dashed #bdcfca;
 }
 
-.privacy-section { padding: 0 0 28px; }
-.privacy-section .section-heading { margin-bottom: 13px; }
-.privacy-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; max-width: 720px; }
-.privacy-card {
-  min-width: 0;
-  padding: 16px 18px 13px;
-  border: 1px solid var(--line);
-  border-top: 4px solid var(--accent);
-  border-radius: 10px;
-  background: #ffffff;
-  box-shadow: 0 5px 15px rgba(25, 52, 57, .04);
-}
-.private-card { border-top-color: #88511d; }
-.privacy-card h3 { margin: 0 0 8px; font-size: 14px; }
-.privacy-card h3 span { margin-right: 5px; color: var(--accent-dark); }
-.private-card h3 span { color: #754216; }
-.privacy-card ul { margin: 0; padding: 0; list-style: none; }
-.privacy-card li {
-  display: grid;
-  grid-template-columns: 115px minmax(0, 1fr);
-  gap: 8px;
-  padding: 6px 0;
-  border-top: 1px solid #e6eeeb;
-  color: var(--muted);
-  font-size: 12px;
-  line-height: 1.45;
-}
-.privacy-card li b { color: var(--ink); }
-
 .values-section { padding: 0 0 30px; }
 .values-card {
   display: grid;
@@ -348,7 +319,6 @@ h1 span { color: #75e2c3; }
 @media (max-width: 900px) {
   .intro-grid { grid-template-columns: 1fr; gap: 20px; }
   .story-grid { grid-template-columns: 1fr; }
-  .privacy-grid { grid-template-columns: 1fr; }
   .values-card { grid-template-columns: 1fr; gap: 8px; }
   .section-heading { align-items: start; }
   .story-card { padding: 16px 18px; }
@@ -370,8 +340,6 @@ h1 span { color: #75e2c3; }
   .section-heading { flex-direction: column; gap: 7px; }
   .section-note { text-align: left; }
   .story-card { padding: 15px 14px; }
-  .privacy-card { padding: 15px 14px 12px; }
-  .privacy-card li { grid-template-columns: 100px minmax(0, 1fr); gap: 6px; font-size: 11px; }
   .site-footer { align-items: start; }
 }
 @media (min-width: 901px) and (max-height: 800px) {
@@ -387,4 +355,3 @@ h1 span { color: #75e2c3; }
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
   .story-card:hover { transform: none; }
 }
-
