@@ -387,4 +387,3 @@ h1 span { color: #75e2c3; }
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
   .story-card:hover { transform: none; }
 }
-
