@@ -238,16 +238,23 @@ h1 span { color: #69d9ff; }
   white-space: nowrap;
 }
 .story-summary {
-  margin: 0 0 9px;
-  padding: 8px 9px;
-  border-left: 2px solid var(--story);
-  border-radius: 0 7px 7px 0;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0 0 10px;
   color: #e5f2ff;
-  background: rgba(38, 84, 113, .22);
-  font-size: 12px;
-  font-weight: 650;
-  line-height: 1.45;
+  font-size: 11px;
+  line-height: 1.4;
 }
+.story-summary > span:not(.summary-arrow), .story-summary > strong {
+  padding: 5px 8px;
+  border: 1px solid color-mix(in srgb, var(--story) 35%, #10283a);
+  border-radius: 6px;
+  background: rgba(26, 64, 87, .5);
+}
+.story-summary > strong { color: #f2f8ff; background: rgba(31, 78, 107, .52); }
+.story-summary .summary-arrow { color: var(--story); font-size: 14px; font-weight: 700; }
 .story-body p {
   display: grid;
   grid-template-columns: 39px minmax(0, 1fr);
@@ -281,8 +288,18 @@ h1 span { color: #69d9ff; }
 .values-heading .eyebrow { margin-bottom: 5px; }
 .values-heading h2 { margin: 0; font-size: clamp(20px, 2vw, 25px); letter-spacing: -.04em; }
 .values-copy { display: grid; gap: 7px; margin: 0; color: var(--muted); font-size: 13px; line-height: 1.65; }
-.values-copy p { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 10px; margin: 0; }
-.values-copy b { color: #85dfff; }
+.values-copy p:not(.values-future) {
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr);
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  padding: 8px 10px;
+  border: 1px solid rgba(82, 139, 176, .32);
+  border-radius: 8px;
+  background: rgba(5, 19, 30, .5);
+}
+.values-copy b { color: #85dfff; font-size: 13px; }
 .values-copy .values-future { display: block; margin-top: 2px; padding-top: 8px; border-top: 1px solid rgba(90, 137, 168, .3); color: #d2e2f1; }
 
 .site-footer {
@@ -324,7 +341,7 @@ h1 span { color: #69d9ff; }
   .lead { font-size: 13px; }
   .section-heading { flex-direction: column; gap: 7px; }
   .story-card { padding: 15px 14px; }
-  .story-summary { font-size: 12px; }
+  .story-summary { font-size: 11px; }
   .values-card { padding: 16px 17px; }
   .values-copy p { grid-template-columns: 1fr; gap: 1px; }
   .site-footer { align-items: start; }
